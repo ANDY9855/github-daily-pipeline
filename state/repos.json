@@ -324,7 +324,7 @@
       "is_new": false,
       "last_action": "Updated README.md with today's maintenance record",
       "last_error": null,
-      "last_processed_date": "2026-11-18-slot-3",
+      "last_processed_date": "2026-11-29-slot-0",
       "manual_review": false,
       "name": "VisionContentForge",
       "queue_position": 22,
@@ -362,25 +362,11 @@
     }
   ],
   "rotation": {
-    "last_repository_id": 1300396935,
-    "last_run_date": "2026-11-28-slot-3",
-    "next_position": 22
+    "last_repository_id": 1269309174,
+    "last_run_date": "2026-11-29-slot-0",
+    "next_position": 23
   },
   "runs": [
-    {
-      "action": "Updated README.md with today's maintenance record",
-      "commit_sha": "f0ae67168b7b3961bf01085e0c3bd3aa950d2ddf",
-      "date": "2026-10-24-slot-0",
-      "error": null,
-      "is_new": false,
-      "next_position": 19,
-      "push_result": "pushed",
-      "repository": "ANDY9855/indeed-apply-bot",
-      "rotation_position": 18,
-      "status": "completed",
-      "timestamp": "2026-10-23T21:02:29.912297+00:00",
-      "total_repositories": 24
-    },
     {
       "action": "Updated README.md with today's maintenance record",
       "commit_sha": "bb07a474b56581dc605e7925909b43d88e550363",
@@ -1765,6 +1751,20 @@
       "rotation_position": 21,
       "status": "completed",
       "timestamp": "2026-11-28T15:05:53.842424+00:00",
+      "total_repositories": 24
+    },
+    {
+      "action": "Updated README.md with today's maintenance record",
+      "commit_sha": "7c155c5c356c3f3bae151f38e03a36a8e332ce78",
+      "date": "2026-11-29-slot-0",
+      "error": null,
+      "is_new": false,
+      "next_position": 23,
+      "push_result": "pushed",
+      "repository": "QamerZaman123/VisionContentForge",
+      "rotation_position": 22,
+      "status": "completed",
+      "timestamp": "2026-11-28T23:24:08.751370+00:00",
       "total_repositories": 24
     }
   ]
