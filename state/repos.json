@@ -9,7 +9,7 @@
       "is_new": false,
       "last_action": "Updated README.md with today's maintenance record",
       "last_error": null,
-      "last_processed_date": "2026-11-20-slot-0",
+      "last_processed_date": "2026-11-30-slot-0",
       "manual_review": false,
       "name": "dumb",
       "queue_position": 1,
@@ -362,25 +362,11 @@
     }
   ],
   "rotation": {
-    "last_repository_id": 1424203695,
-    "last_run_date": "2026-11-29-slot-3",
-    "next_position": 1
+    "last_repository_id": 1422994218,
+    "last_run_date": "2026-11-30-slot-0",
+    "next_position": 2
   },
   "runs": [
-    {
-      "action": "Updated README.md with today's maintenance record",
-      "commit_sha": "bf913c737ac577884c36e4300bfe2f1559edd6e5",
-      "date": "2026-10-24-slot-3",
-      "error": null,
-      "is_new": false,
-      "next_position": 22,
-      "push_result": "pushed",
-      "repository": "ANDY9855/vision",
-      "rotation_position": 21,
-      "status": "completed",
-      "timestamp": "2026-10-24T15:26:29.004242+00:00",
-      "total_repositories": 24
-    },
     {
       "action": "Updated README.md with today's maintenance record",
       "commit_sha": "136e7976628e92ed3944a169f7b7a579100fc688",
@@ -1765,6 +1751,20 @@
       "rotation_position": 24,
       "status": "completed",
       "timestamp": "2026-11-29T15:07:24.213074+00:00",
+      "total_repositories": 24
+    },
+    {
+      "action": "Updated README.md with today's maintenance record",
+      "commit_sha": "d7c0848902ca4a43db32dedfd83c8deb618a6921",
+      "date": "2026-11-30-slot-0",
+      "error": null,
+      "is_new": false,
+      "next_position": 2,
+      "push_result": "pushed",
+      "repository": "ANDY9855/dumb",
+      "rotation_position": 1,
+      "status": "completed",
+      "timestamp": "2026-11-29T23:43:24.994961+00:00",
       "total_repositories": 24
     }
   ]
