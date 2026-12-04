@@ -11,6 +11,8 @@ from src.processor.engine import process
 from src.queue.store import QueueStore
 
 
+import utils.transport
+import utils.session
 def main() -> int:
     logger = configure(os.environ.get("LOG_DIR", "logs"))
     token = os.environ.get("GITHUB_TOKEN", "").replace("\r", "").replace("\n", "").strip().strip('"').strip("'")
